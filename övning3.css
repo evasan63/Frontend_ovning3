@@ -20,14 +20,14 @@ body {
    2. HEADER & MENY
    ========================================================================== */
 #header-section {
-  background-color: #0e4936;
+  background-color: #252a55;
   padding: 1.5rem;
   text-align: center;
   border-bottom: 2px solid #334155;
 }
 
 .logo {
-  color: #1aec59;
+  color: #38bdf8;
   font-size: 2rem;
   font-weight: bold;
   margin-bottom: 0.5rem;
@@ -41,7 +41,7 @@ body {
 }
 
 .menu-links a {
-  color: #b5df43;
+  color: #38bdf8;
   text-decoration: none;
   font-weight: bold;
   padding: 0.75rem 1rem;
@@ -49,7 +49,7 @@ body {
 }
 
 .menu-links a:hover {
-  color: #38bdf8;
+  color: #edf0f1;
   text-decoration: underline;
 }
 
@@ -73,7 +73,7 @@ body {
   flex: 2; /* Tar upp mer plats */
   flex-direction: row;
   flex-wrap: wrap;
-  background-color: #5978aa;
+  background-color: #4f6a97;
   border: 4px solid #475569;
   border-radius: 8px;
   padding: 2rem;
@@ -81,26 +81,26 @@ body {
 
 .info-sidebar {
   flex: 1; /* Tar upp mindre plats */
-  background-color: #5978aa;
+  background-color: #4f6a97;
   border: 4px solid #475569;
   padding: 1.5rem;
   border-radius: 8px;
 
   /* LEDTRÅD TILL ELEVERNA: Kontrasten på denna text är alldeles för svag! */
-  color: #e8ebee;
-  border: 1px solid #334155;
+  color: #fcfcfd;
+  border: 4px solid #334155;
 }
 
 .status-sidebar {
   flex: 1; /* Tar upp mindre plats */
-  background-color: #5978aa;
+  background-color: #4f6a97;
   border: 4px solid #475569;
   border-radius: 8px;
   padding: 1.5rem;
 
   /* LEDTRÅD TILL ELEVERNA: Kontrasten på denna text är alldeles för svag! */
-  color: #e8ebee;
-  border: 1px solid #334155;
+  color: #fcfcfd;
+  border: 4px solid #334155;
 }
 
 /* ==========================================================================
@@ -154,8 +154,8 @@ body {
    ================================================== */
 
 #footer-area {
-  background-color: #0e4936;
-  color: #b5df43;
+  background-color: #252a55;
+  color: #38bdf8;
   text-align: center;
   padding: 1rem;
   border-top: 2px solid #334155;
