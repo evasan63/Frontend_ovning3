@@ -20,14 +20,14 @@ body {
    2. HEADER & MENY
    ========================================================================== */
 #header-section {
-  background-color: #1e293b;
+  background-color: #0e4936;
   padding: 1.5rem;
   text-align: center;
   border-bottom: 2px solid #334155;
 }
 
 .logo {
-  color: #38bdf8;
+  color: #1aec59;
   font-size: 2rem;
   font-weight: bold;
   margin-bottom: 0.5rem;
@@ -41,7 +41,7 @@ body {
 }
 
 .menu-links a {
-  color: #94a3b8;
+  color: #b5df43;
   text-decoration: none;
   font-weight: bold;
   padding: 0.75rem 1rem;
@@ -71,7 +71,9 @@ body {
 
 .garage-container {
   flex: 2; /* Tar upp mer plats */
-  background-color: #1e293b;
+  flex-direction: row;
+  flex-wrap: wrap;
+  background-color: #5978aa;
   border: 4px solid #475569;
   border-radius: 8px;
   padding: 2rem;
@@ -79,9 +81,22 @@ body {
 
 .info-sidebar {
   flex: 1; /* Tar upp mindre plats */
-  background-color: #1e293b;
+  background-color: #5978aa;
+  border: 4px solid #475569;
   padding: 1.5rem;
   border-radius: 8px;
+
+  /* LEDTRÅD TILL ELEVERNA: Kontrasten på denna text är alldeles för svag! */
+  color: #e8ebee;
+  border: 1px solid #334155;
+}
+
+.status-sidebar {
+  flex: 1; /* Tar upp mindre plats */
+  background-color: #5978aa;
+  border: 4px solid #475569;
+  border-radius: 8px;
+  padding: 1.5rem;
 
   /* LEDTRÅD TILL ELEVERNA: Kontrasten på denna text är alldeles för svag! */
   color: #e8ebee;
@@ -139,8 +154,8 @@ body {
    ================================================== */
 
 #footer-area {
-  background-color: #1e293b;
-  color: #94a3b8;
+  background-color: #0e4936;
+  color: #b5df43;
   text-align: center;
   padding: 1rem;
   border-top: 2px solid #334155;
