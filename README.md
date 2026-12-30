@@ -4,23 +4,20 @@
 
 SmartParking Live är en digital parkeringskarta för SmartParking AB. Webbsidan visar lediga och upptagna parkeringsplatser samt information om priser och parkeringsregler.
 
-Övningens syfte är att förbättra en befintlig webbsida genom semantisk HTML5, sökmotoroptimering (SEO), tillgänglighet (WCAG) och ARIA, med bibehållen Flexbox-layout.
-
 ## Teknologier
 
 - **HTML5** – semantisk struktur och innehåll.
 - **CSS3 och Flexbox** – layout, responsiv design och fokusmarkering.
 - **WCAG** – riktlinjer för digital tillgänglighet.
 - **ARIA** – tillgängliga namn för parkeringsrutorna.
-- **SVG** – favicon för webbläsarens flik.
 - **Google Lighthouse** – automatiserad kontroll av tillgänglighet och SEO.
 
 ## Projektstruktur
 
 ```text
 .
-├── övning3.html    # Webbsidans struktur och innehåll
-├── övning3.css     # Layout, design och tillgänglighet
+├── index.html     # Webbsidans struktur och innehåll
+├── övning3.css    # Layout, design och tillgänglighet
 └── README.md      # Projektdokumentation
 ```
 
@@ -53,7 +50,7 @@ Fokusmarkeringen gör tangentbordsnavigation tydlig:
 ```css
 .spot:focus-visible,
 .menu-links a:focus-visible {
-  outline: 4px solid #facc15;
+  outline: 4px solid #edf0f1;
   outline-offset: 5px;
 }
 ```
@@ -76,7 +73,7 @@ En saknad favicon orsakade HTTP 404 i webbläsarens konsol. Detta löstes med f�
 
 1. Öppna projektmappen i Visual Studio Code.
 2. Öppna `index.html` med tillägget Live Server, eller direkt i webbläsaren.
-3. Använd menyn för att navigera mellan karta och information.
+3. Använd menyn för att navigera mellan karta, information och anläggningens status.
 4. Testa tangentbordsnavigation med Tab och Shift + Tab.
 
 ## Testning med Lighthouse
